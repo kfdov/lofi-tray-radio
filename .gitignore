@@ -1,0 +1,9 @@
+# downloaded by setup.ps1
+bin/
+
+# created while running (mpv.log contains your IP address)
+*.log
+log.txt
+settings.json
+song-debug.txt
+tray-icon.png
